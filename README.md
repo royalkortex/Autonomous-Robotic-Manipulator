@@ -103,7 +103,7 @@ Team lead and mechanical design lead on a 5-person team. Responsible for:
 
 ## Team
 
-- **Owen Asbridge** — Mechanical Design & Integration, Team Lead
+- **Alberto Perfecto** — Mechanical Design & Integration, Team Lead
 - **Cadyn Chaput** — Actuation & Power Electronics
 - **Jakson Santi** — Sensing & Measurement
 - **Sarah Mitzel** — Control, Logic & Software
