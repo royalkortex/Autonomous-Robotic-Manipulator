@@ -4,10 +4,6 @@ Wheeled autonomous robot that identifies, picks up, and delivers three colored c
 
 ![Full robot assembly](media/Full_robot_assembly.png)
 
-## Demo
-
-[![Watch the demo](https://img.youtube.com/vi/497uHKiroMU/maxresdefault.jpg)](https://www.youtube.com/watch?v=497uHKiroMU)
-
 *Click to watch the full run on YouTube.*
 
 ## Overview
