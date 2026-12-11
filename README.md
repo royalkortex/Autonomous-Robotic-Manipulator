@@ -1,6 +1,6 @@
 # Autonomous Pick-and-Place Robot
 
-Wheeled autonomous robot that identifies, picks up, and delivers three colored cubes to matching drop-off cups without human intervention. Built for ME351 Mechatronics at South Dakota School of Mines, Spring 2026. Full three-block delivery cycle completes in **65 seconds**.
+Wheeled autonomous robot that identifies, picks up, and delivers three colored cubes to matching drop-off cups without human intervention.  Full three-block delivery cycle completes in **65 seconds**.
 
 ![Full robot assembly](media/Full_robot_assembly.png)
 
